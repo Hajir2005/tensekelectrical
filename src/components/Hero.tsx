@@ -35,9 +35,9 @@ export function Hero() {
         <img
           src="/images/hero-electrician.webp"
           alt=""
-          className="h-full w-full object-cover opacity-20"
+          className="h-full w-full object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-charcoal/90 via-charcoal/80 to-charcoal/90" />
+        <div className="absolute inset-0 bg-linear-to-r from-charcoal/90 via-charcoal/70 to-charcoal/50" />
       </div>
 
       {/* Subtle pattern overlay */}
@@ -52,12 +52,12 @@ export function Hero() {
               Fully Licensed & Certified Electricians
             </span>
 
-            <h1 className="font-heading text-5xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl leading-[1]">
+            <h1 className="font-heading text-5xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl leading-none">
               Your Trusted <span className="text-gold">Electrical Experts</span>{" "}
               in Melbourne
             </h1>
 
-            <p className="mt-6 max-w-xl text-lg text-white/60 leading-relaxed">
+            <p className="mt-6 max-w-xl text-lg text-white/80 leading-relaxed">
               Professional, reliable electrical services for residential and
               commercial properties. Available 24/7 for emergency callouts.
             </p>
@@ -84,10 +84,10 @@ export function Hero() {
               {trustBadges.map((badge) => (
                 <div
                   key={badge.label}
-                  className="flex items-center gap-2 text-sm text-white/40"
+                  className="flex items-center gap-2 text-sm text-white/70"
                 >
                   <badge.icon
-                    className="h-5 w-5 text-gold/60"
+                    className="h-5 w-5 text-gold"
                     aria-hidden="true"
                   />
                   <span>{badge.label}</span>

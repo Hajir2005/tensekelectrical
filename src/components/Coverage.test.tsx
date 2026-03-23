@@ -25,9 +25,9 @@ describe("Coverage", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders the Melbourne Service Area text in the map placeholder", () => {
+  it("renders the map iframe", () => {
     render(<Coverage />);
-    expect(screen.getByText("Melbourne Service Area")).toBeInTheDocument();
+    expect(screen.getByTitle("Map showing Point Cook")).toBeInTheDocument();
   });
 
   it("renders the Western Suburbs column heading", () => {
@@ -56,8 +56,8 @@ describe("Coverage", () => {
 
   it("renders suburb names from Western Suburbs", () => {
     render(<Coverage />);
-    expect(screen.getByText("Point Cook")).toBeInTheDocument();
-    expect(screen.getByText("Tarneit")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Point Cook" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Tarneit" })).toBeInTheDocument();
   });
 
   it("renders suburb names from Inner Suburbs", () => {

@@ -3,3 +3,6 @@ dist
 .vite
 *.local
 figma-capture/
+screenshot-*.png
+snapshot-*.txt
+public/favref.png
