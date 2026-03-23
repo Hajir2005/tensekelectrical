@@ -75,39 +75,50 @@ const services: Service[] = [
 
 function ServiceCard({ title, description, icon: Icon }: Service) {
   return (
-    <article className="group bg-white border border-gray-200 rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-electric-blue">
+    <article className="group relative bg-white border border-warm-border rounded-sm p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/8 hover:border-gold/30 overflow-hidden">
+      {/* Gold top accent on hover */}
+      <div
+        className="absolute top-0 left-0 right-0 h-[2px] bg-gold scale-x-0 transition-transform duration-300 origin-left group-hover:scale-x-100"
+        aria-hidden="true"
+      />
+
       <div
         role="img"
-        className="w-14 h-14 rounded-lg bg-electric-blue flex items-center justify-center mb-5"
+        className="w-14 h-14 rounded-full bg-gold/10 flex items-center justify-center mb-5 transition-colors duration-300 group-hover:bg-gold/15"
         aria-label={`${title} icon`}
       >
-        <Icon className="w-7 h-7 text-white" aria-hidden="true" />
+        <Icon className="w-7 h-7 text-gold" aria-hidden="true" />
       </div>
-      <h3 className="text-xl font-bold text-gray-900 mb-3">{title}</h3>
-      <p className="text-gray-600 leading-relaxed">{description}</p>
+      <h3 className="font-heading text-xl font-bold text-charcoal mb-3">
+        {title}
+      </h3>
+      <p className="text-charcoal/50 leading-relaxed">{description}</p>
     </article>
   );
 }
 
 export function Services() {
   return (
-    <section id="services" className="bg-surface py-20 px-4 sm:px-6 lg:px-8">
+    <section
+      id="services"
+      className="bg-surface py-20 px-4 sm:px-6 lg:px-8 pattern-dots"
+    >
       <div className="max-w-7xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-16">
-          <span className="text-sm uppercase tracking-wide text-electric-blue font-semibold">
+          <span className="text-sm tracking-widest text-gold font-semibold uppercase">
             What We Offer
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-gray-900">
+          <h2 className="mt-4 font-heading text-4xl sm:text-5xl font-extrabold text-charcoal gold-underline-center">
             Our Professional Services
           </h2>
-          <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="mt-8 text-lg text-charcoal/50 max-w-2xl mx-auto">
             Comprehensive electrical solutions for your home and business
           </p>
         </div>
 
         {/* Services grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service) => (
             <ServiceCard key={service.title} {...service} />
           ))}
@@ -115,12 +126,12 @@ export function Services() {
 
         {/* CTA */}
         <div className="text-center mt-16">
-          <p className="text-gray-600 text-lg mb-6">
+          <p className="text-charcoal/50 text-lg mb-6">
             Need a service not listed? Contact us for a custom solution.
           </p>
           <a
             href="#contact"
-            className="inline-block bg-electric-blue text-white font-semibold px-8 py-3 rounded-lg hover:bg-electric-blue-light transition-colors duration-300"
+            className="inline-block bg-gold text-white font-semibold px-8 py-3.5 rounded-sm transition-all duration-300 hover:bg-gold-dark hover:shadow-lg hover:shadow-gold/20"
           >
             Contact Us
           </a>

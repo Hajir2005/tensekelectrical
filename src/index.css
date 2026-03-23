@@ -1,17 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #1e3a5f;
-  --color-primary-light: #2b5a8f;
-  --color-primary-dark: #0f1f33;
-  --color-accent: #f59e0b;
-  --color-accent-light: #fbbf24;
+  --color-primary: #1a1a1a;
+  --color-primary-light: #333333;
+  --color-primary-dark: #0d0d0d;
+  --color-accent: #d4a543;
+  --color-accent-light: #e8c36a;
+  --color-accent-dark: #b8912e;
   --color-electric-blue: #2563eb;
   --color-electric-blue-light: #3b82f6;
-  --color-surface: #f8fafc;
-  --color-surface-alt: #f1f5f9;
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-heading: "Inter", system-ui, -apple-system, sans-serif;
+  --color-surface: #f8f8f6;
+  --color-surface-alt: #f0efec;
+
+  /* Premium light theme */
+  --color-warm-white: #fafaf8;
+  --color-warm-gray: #f5f4f1;
+  --color-warm-border: #e8e6e1;
+  --color-charcoal: #1a1a1a;
+  --color-charcoal-light: #2d2d2d;
+  --color-gold: #c9962c;
+  --color-gold-light: #dab04a;
+  --color-gold-dark: #a67b1d;
+
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-heading: "Sora", "DM Sans", system-ui, sans-serif;
 }
 
 html {
@@ -22,4 +34,53 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;
+  color: var(--color-charcoal);
+}
+
+/* Subtle dot pattern for section backgrounds */
+.pattern-dots {
+  background-image: radial-gradient(
+    circle,
+    rgba(201, 150, 44, 0.07) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Subtle line pattern */
+.pattern-lines {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 40px,
+    rgba(0, 0, 0, 0.015) 40px,
+    rgba(0, 0, 0, 0.015) 41px
+  );
+}
+
+/* Gold glow effect */
+.glow-gold {
+  box-shadow:
+    0 4px 24px rgba(201, 150, 44, 0.12),
+    0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* Gold underline accent */
+.gold-underline::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--color-gold);
+  margin-top: 16px;
+}
+
+.gold-underline-center::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--color-gold);
+  margin: 16px auto 0;
 }

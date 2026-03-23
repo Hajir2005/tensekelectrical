@@ -6,12 +6,16 @@ describe("Footer", () => {
   describe("Company info", () => {
     it("renders company name TENSEK", () => {
       render(<Footer />);
-      expect(screen.getByText("TENSEK")).toBeInTheDocument();
+      expect(
+        screen.getByRole("img", { name: /tensek electrical/i }),
+      ).toBeInTheDocument();
     });
 
     it("renders ELECTRICAL text", () => {
       render(<Footer />);
-      expect(screen.getByText("ELECTRICAL")).toBeInTheDocument();
+      expect(
+        screen.getByAltText("Tensek Electrical"),
+      ).toBeInTheDocument();
     });
 
     it("renders company description", () => {

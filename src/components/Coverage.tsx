@@ -33,14 +33,14 @@ function SuburbColumn({
 }) {
   return (
     <div>
-      <h3 className="mb-4 border-l-4 border-[#2563eb] pl-3 text-lg font-bold text-gray-900">
+      <h3 className="mb-4 border-l-2 border-gold pl-4 font-heading text-lg font-bold text-charcoal">
         {title}
       </h3>
       <ul className="space-y-2">
         {suburbs.map((suburb) => (
           <li
             key={suburb}
-            className="cursor-default py-1 pl-3 text-gray-600 transition-colors hover:text-blue-600"
+            className="cursor-default py-1.5 pl-4 text-charcoal/50 transition-colors hover:text-gold"
           >
             {suburb}
           </li>
@@ -52,17 +52,20 @@ function SuburbColumn({
 
 export function Coverage() {
   return (
-    <section id="coverage" className="bg-white px-4 py-20 sm:px-6 lg:px-8">
+    <section
+      id="coverage"
+      className="bg-surface px-4 py-20 sm:px-6 lg:px-8 pattern-dots"
+    >
       <div className="mx-auto max-w-6xl">
         {/* Section Header */}
         <div className="mb-12 text-center">
-          <span className="text-sm font-semibold uppercase tracking-wide text-blue-600">
+          <span className="text-sm font-semibold tracking-widest text-gold uppercase">
             Our Service Areas
           </span>
-          <h2 className="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">
+          <h2 className="mt-4 font-heading text-4xl font-extrabold text-charcoal sm:text-5xl gold-underline-center">
             Areas We Serve
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+          <p className="mx-auto mt-8 max-w-2xl text-lg text-charcoal/50">
             Providing quality electrical service throughout Melbourne and
             surrounding suburbs.
           </p>
@@ -70,16 +73,13 @@ export function Coverage() {
 
         {/* Map Placeholder */}
         <div className="mx-auto mb-16 max-w-lg">
-          <div className="flex flex-col items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-gray-100 px-8 py-16 shadow-sm">
-            <div className="mb-4 flex items-center gap-2 text-blue-500">
+          <div className="flex flex-col items-center justify-center bg-white border border-warm-border rounded-sm px-8 py-16 shadow-sm">
+            <div className="mb-4 flex items-center gap-2 text-gold/40">
               <MapIcon className="h-6 w-6" aria-hidden="true" />
               <Navigation className="h-5 w-5" aria-hidden="true" />
             </div>
-            <MapPin
-              className="mb-3 h-12 w-12 text-blue-600"
-              aria-hidden="true"
-            />
-            <p className="text-lg font-semibold text-gray-800">
+            <MapPin className="mb-3 h-12 w-12 text-gold" aria-hidden="true" />
+            <p className="font-heading text-lg font-bold text-charcoal">
               Melbourne Service Area
             </p>
           </div>
@@ -94,13 +94,13 @@ export function Coverage() {
 
         {/* CTA */}
         <div className="text-center">
-          <p className="text-gray-600">
+          <p className="text-charcoal/50">
             Don't see your area? Contact us to check if we service your
             location.
           </p>
           <a
             href="#contact"
-            className="mt-2 inline-block font-semibold text-blue-600 transition-colors hover:text-blue-800"
+            className="mt-3 inline-block font-semibold text-gold transition-colors hover:text-gold-dark text-sm"
           >
             Contact Us
           </a>

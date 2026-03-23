@@ -26,14 +26,11 @@ describe("Header", () => {
   });
 
   describe("Logo", () => {
-    it("renders company name TENSEK", () => {
+    it("renders logo image with alt text", () => {
       render(<Header />);
-      expect(screen.getByText("TENSEK")).toBeInTheDocument();
-    });
-
-    it("renders ELECTRICAL text", () => {
-      render(<Header />);
-      expect(screen.getByText("ELECTRICAL")).toBeInTheDocument();
+      expect(
+        screen.getByRole("img", { name: /tensek electrical/i }),
+      ).toBeInTheDocument();
     });
   });
 

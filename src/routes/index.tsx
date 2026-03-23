@@ -5,6 +5,7 @@ import { Coverage } from "@/components/Coverage";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import { Process } from "@/components/Process";
 import { Services } from "@/components/Services";
 import { Testimonials } from "@/components/Testimonials";
 
@@ -21,6 +22,7 @@ function HomePage() {
         <About />
         <Services />
         <Testimonials />
+        <Process />
         <Contact />
         <Coverage />
       </main>
