@@ -1,13 +1,5 @@
-import {
-  Clock,
-  Facebook,
-  Instagram,
-  Linkedin,
-  Mail,
-  MapPin,
-  Phone,
-  Twitter,
-} from "lucide-react";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Twitter } from "./BrandIcons";
 
 const quickLinks = [
   { name: "Home", href: "#home" },
